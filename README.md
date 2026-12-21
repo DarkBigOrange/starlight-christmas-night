@@ -4,7 +4,7 @@
 
 ## 🎄 在线试玩
 
-**https://DarkBigOrange.toLowerCase()}.github.io/starlight-christmas-night/**
+**https://darkbigorange.github.io/starlight-christmas-night/**
 
 <img src="./qr.png" width="280" alt="扫码打开星愿圣诞夜">
 
